@@ -8,13 +8,13 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@aws-sdk/credential-providers": "3.1164.0",
+    "@aws-sdk/credential-providers": "3.1169.0",
     "@google-cloud/storage": "8.4.0"
   },
   "devDependencies": {
     "@types/bun": "1.4.4",
-    "oxfmt": "0.77.0",
-    "oxlint": "1.92.0",
+    "oxfmt": "0.78.0",
+    "oxlint": "1.93.0",
     "typescript": "7.0.2"
   }
 }
