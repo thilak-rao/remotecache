@@ -1,7 +1,7 @@
 FROM oven/bun:1.4.5-alpine@sha256:da816670775f4c2b4e990b6b1847cf5540dcdc721a42033dd331ce7a88ba6a3b
 
 # Pull OpenSSL fixes that land in Alpine before the base image is rebuilt.
-RUN apk add --no-cache su-exec && apk upgrade --no-cache libssl3 libcrypto3
+RUN apk add --no-cache su-exec && apk upgrade --no-cache libssl3 libcrypto3 busybox busybox-binsh ssl_client
 
 WORKDIR /app
 
